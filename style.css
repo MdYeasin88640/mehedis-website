@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* body start  */
+body {
+    min-height: 100vh;
+    background-color: #FBFAF5;
+    background-size: cover;
+    background-position: center;
+}
+/* body ended */
+
+/* header section start  */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    background: linear-gradient(#033747,#012733);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* transition:  0.5s; */
+    backdrop-filter: blur(10px);
+    /* z-index: 1000; */
+    border-bottom: 2px solid  rgba(255, 255, 255, .3);
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, #d4c6c6d0, transparent);
+    transition:  .5s;
+
+}
+
+.header:hover::before {
+    left: 100%;
+    /* transition:  0.5s; */
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    cursor: default;
+}
+
+.navbar a {
+    font-size: 15px;
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    transition:  .5s;
+}
+
+.navbar a i {
+    font-size: 20px;
+    position: center;
+    height: 8px;
+    width: -4px;
+}
+
+/* .call-icon {
+    font-size: 25px;
+    position: center;
+    height: 4px;
+    width: -4px;
+} */
+
+.navbar a:hover {
+    color: #cc9562;
+}
+
+/* header ended */
+
+/* hero section start  */
+.content-items{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background: radial-gradie( #225e72, #5b3568);
+    height: 100vh;
+    margin: 0;
+}
+
+.hero{
+    min-height: 100vh;
+    background-image: url(image/360_F_655890432_1b2rELT8YB3Xz7dU1c1niwuVX5zOpvva.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    text-align: center;
+    color: #fff;
+}
+.content h1{
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.content p{
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.content .btn{
+     font-size: 18px;
+     padding: 10px 20px;
+     background-color: #225e72;
+     color: #fff;
+     border-radius: 5px;
+     text-decoration: none;
+}
+
+
+
+#menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+    color: #ffffff;
+    display: none;
+}
+
+/* hero seection ennded */
+
+
+/* footer section start */
+.foot{
+ background-color: #033747;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: #033747;
+}
+
+.footer-col ul{
+    list-style: none;
+}
+
+.footer-col h4{
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 20px;
+    position: relative;
+}
+
+.footer-col h4::before{
+    width: 76px;
+    height: 2px;
+    position: absolute;
+    border-color: #e91e64;
+    bottom: -18px;
+}
+
+.footer-col ul li{
+    padding:10px 0;
+}
+
+.footer-col ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.footer-col ul li a:hover{
+    opacity: 1;
+}
+
+.footer-col input{
+    border: none;
+    width: 250px;
+    height: 45px;
+    display: block;
+    padding-left: 20px;
+    margin: 14px 0;
+}
+
+.footer-col .inputSubmit{
+    padding: 0px 20px;
+    background-color: #e91e64;
+    border: none;
+    color: #fff;
+}
+
+.col p{
+    color:white;
+}
+
+.row hr{
+    opacity: 0.7s;
+}
+
+.social-links {
+    margin-bottom: 20px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.social-links img {
+    width: 20px;
+    height: 20px;
+    transition: 0.3s;
+}
+
+.social-links img:hover {
+    transform: scale(1.2);
+}
+
+/* footer ended */
+
+/* BREAKPOINT */
+@media (max-width: 992px) {
+    .header {
+        padding: 1.25rem 4%;
+    }
+}
+
+@media (max-width: 768px) {
+    #menu-icon {
+        display: block;
+    }
+
+    .navbar{
+        position: fixed;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: .5rem 4%;
+        background: linear-gradient(#033747,#012733);
+        border-bottom: 2px solid rgba(255, 255, 255, .3);
+        display: none;
+
+    }
+    .navbar.active{
+        display: block;
+        
+    }
+
+    .navbar a {
+        display: block;
+        margin: 1.5rem 0;
+    }
+
+}
+
